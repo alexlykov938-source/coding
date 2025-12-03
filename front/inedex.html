@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Размеры и отступы</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <script>
+            document.addEventListener("DOMContentLoaded", function(){
+                var container = document.querySelector('.popup-container');
+                var popupButtons = document.querySelectorAll('.open-popup');
+                for (let i = 0; i < popupButtons.length; i++) {
+                    popupButtons[i].addEventListener('click', function(){
+                        container.style.display = 'flex';
+                    });
+                }
+                
+                container.addEventListener('click', function(event){
+                    if(event.target == container) {
+                        container.style.display = 'none';
+                    }
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <div class="popup-container">
+            <form class="popup">
+                <input type="text" placeholder="Введите ваше имя">
+                <input type="email" placeholder="Введите ваш email">
+                <button type="button" class="dark-button">Отправить</button>
+            </form>
+        </div>
+        <header>
+            <div class="fixed-container">
+                <div class="header-menu">
+                    <a href="#">Услуги</a>
+                    <a href="#">Портфолио</a>
+                    <a href="#">Стоимость</a>
+                </div>
+                <div class="header-contacts">
+                    <span>+7 904 025-49-68</span>
+                    <button class="light-button open-popup">Заказать звонок</button>
+                </div>
+            </div>
+        </header>
+        <section class="first-block">
+            <div class="fixed-container">
+                <h1>Лыков Александр</h1>
+                <p>Full-Stack-разработчик</p>
+                <button class="dark-button open-popup">Узнать больше</button>
+            </div>
+        </section>
+        <section class="services-section">
+            <div class="fixed-container">
+                <h2>Что я делаю</h2>
+                <div class="services">
+                    <div class="service-item">
+                        <img src="img/boom.png" alt="Взломать пентегон">
+                        <div class="service-text">Взломать пентегон</div>
+                    </div>
+                    <div class="service-item">
+                        <img src="img/jopa.jpg" alt="Взлом жопы">
+                        <div class="service-text">Взлом жопы</div>
+                    </div>
+                    <div class="service-item">
+                        <img src="img/tatar.jpg" alt="Продаю электрототаров">
+                        <div class="service-text">Продаю электрототаров</div>
+                    </div>
+                    <div class="service-item">
+                        <img src="img/gad.jpg" alt="Гадание по ip">
+                        <div class="service-text">Гадание по ip</div>
+                    </div>
+                </div>
+                <button class="light-button open-popup">Узнать стоимость</button>
+            </div>
+        </section>
+        <section class="portfolio-section">
+            <div class="fixed-container">
+                <h2>Примеры работ</h2>
+                <div class="portfolio">
+                    <div class="portfolio-item">
+                        <img src="https://via.placeholder.com/300x200/3d52fe/ffffff?text=Пример+1" alt="Пример работы 1">
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://via.placeholder.com/300x200/3d52fe/ffffff?text=Пример+2" alt="Пример работы 2">
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://via.placeholder.com/300x200/3d52fe/ffffff?text=Пример+3" alt="Пример работы 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="price-info">
+            <div class="fixed-container">
+                <h2>Адаптивная вёрстка под все устройства и браузеры от 1000 р. всего за 4 часа</h2>
+                <p>Цена может меняться в зависимости от сложности работы и сроков выполнения</p>
+            </div>
+        </section>
+        <footer>
+            <div class="fixed-container">
+                <div class="footer-content">
+                    <div class="footer-menu">
+                        <a href="#">Услуги</a>
+                        <a href="#">Портфолио</a>
+                        <a href="#">Стоимость</a>
+                    </div>
+                    <div class="footer-contacts">
+                        <p class="phone">+7 904 025-49-68</p>
+                        <p class="email">lykov@example.com</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">Telegram</a>
+                        <a href="#" class="social-link">VK</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
